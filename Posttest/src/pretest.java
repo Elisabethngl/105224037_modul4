@@ -4,7 +4,7 @@ class Mahasiswa {
     String jurusan;
 }
 
-public class Main {
+public class pretest {
     public static void main(String[] args) {
        
         Mahasiswa mhsBaru = new Mahasiswa();
